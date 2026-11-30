@@ -30,8 +30,7 @@ Conformance is reported criterion by criterion rather than as a blanket claim. T
 
 Use this page to verify the component against your own accessibility checklist, and to learn how to configure the Grid for an accessible deployment.
 
-<!-- TODO: link to the live Accessibility sample here, in the form:
-     To try it hands-on, see the live [Accessibility sample](<snippet url>). -->
+**Related sample**: [Grid (TreeGrid). Accessibility](https://snippet.dhtmlx.com/2muf60he?mode=wide)
 
 ## Scope
 
@@ -145,8 +144,9 @@ const grid = new dhx.Grid("grid_container", {
 });
 ~~~
 
-<!-- TODO: live demo iframe for the accessible grid setup, as:
-     <iframe src="https://snippet.dhtmlx.com/<id>?mode=result" frameborder="0" class="snippet_iframe" width="100%" height="700"></iframe> -->
+The following example combines the settings above in an editable Grid in the TreeGrid mode, where you can switch between the selection modules and the high-contrast themes:
+
+<iframe src="https://snippet.dhtmlx.com/2muf60he?mode=result" frameborder="0" class="snippet_iframe" width="100%" height="764"></iframe>
 
 The sections below describe each capability in detail.
 
