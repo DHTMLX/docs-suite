@@ -66,7 +66,7 @@ const data = [
         </tr>
         <tr>
             <td><b>hotkey</b></td>
-            <td>(optional) the name of a keyboard shortcut for a menu item</td>
+            <td>(optional) the name of a keyboard shortcut for a menu item. The keys are joined with the "+" sign, for example, "Ctrl+N". A special character is written as it is typed, for example, "Ctrl++" or "Ctrl+-", without the "Shift" modifier</td>
         </tr>
         <tr>
             <td><b>html</b></td>
