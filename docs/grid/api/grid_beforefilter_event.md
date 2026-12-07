@@ -16,7 +16,7 @@ The event can be canceled by returning `false`.
 
 ~~~jsx
 beforeFilter: (
-    value: string | string[] | Date | Date[],
+    value: string | number | boolean | (string | number | boolean)[] | Date | Date[],
     colId?: string | number
 ) => void | boolean;
 ~~~
@@ -24,7 +24,7 @@ beforeFilter: (
 @params:
 The callback of the event is called with the following parameters:
 
-- `value: string | string[] | Date | Date[]` - the value by which the data will be filtered
+- `value: string | number | boolean | (string | number | boolean)[] | Date | Date[]` - the value by which the data will be filtered
 - `colId: string | number` - the ID of the column the filter is applied to
 
 @returns:
@@ -41,5 +41,6 @@ grid.events.on("beforeFilter", (value, colId) => {
 **Related sample**: [Grid. Events](https://snippet.dhtmlx.com/9zeyp4ds)
 
 @changelog: 
+- The `value` parameter of the callback function can be a number, a boolean or an array of such values since v9.4.4
 - The `value` parameter of the callback function can be a *Date* object or an array of *Date[]* objects since v9.3
 - Added in v8.0

@@ -102,7 +102,7 @@ scales: {
         </tr>
         <tr>
             <td><b>scaleRotate</b></td>
-            <td>(optional) the degree of rotation of labels of data items on the scale <br/><br><b>Related Sample: </b><a href="https://snippet.dhtmlx.com/iw00fgl5" target="_blank">Chart. Scale rotate</a></td>
+            <td>(optional) the degree of rotation of labels of data items on the scale. For the bottom and top scales, the chart reserves room for the rotated labels, unless the <i>size</i> of the scale is set <br/><br><b>Related Sample: </b><a href="https://snippet.dhtmlx.com/iw00fgl5" target="_blank">Chart. Scale rotate</a></td>
         </tr>
         <tr>
             <td><b>scalePadding</b></td>
@@ -154,7 +154,7 @@ scales: {
         </tr>
         <tr>
             <td><b>size</b></td>
-            <td>(optional) sets the padding between the scale and the chart container</td>
+            <td>(optional) sets the padding between the scale and the chart container. If the size is set, it is fixed and doesn't grow to fit the labels rotated with <i>scaleRotate</i></td>
         </tr>
         <tr>
             <td><b>locator</b></td>

@@ -70,7 +70,7 @@ const data = [
         </tr>
         <tr>
             <td><b>hotkey</b></td>
-            <td>(optional) the name of the hot key for the button</td>
+            <td>(optional) the name of the hot key for the button. The keys are joined with the "+" sign, for example, "Ctrl+N". A special character is written as it is typed, for example, "Ctrl++" or "Ctrl+-", without the "Shift" modifier</td>
         </tr>
         <tr>
             <td><b>size</b></td>

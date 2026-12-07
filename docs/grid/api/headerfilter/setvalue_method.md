@@ -8,12 +8,12 @@ description: You can explore the setValue method of the header filter of Grid in
 
 @short: Sets the filter value
 
-@signature: {'setValue(value: string | string[] | Date | Date[]): void;'}
+@signature: {'setValue(value: string | number | boolean | (string | number | boolean)[] | Date | Date[]): void;'}
 
 @descr:
 #### Usage
 
-- for inputFilter, selectFilter, comboFilter
+- for inputFilter, selectFilter
 
 ~~~jsx
 setValue(value: string): void; 
@@ -22,7 +22,7 @@ setValue(value: string): void;
 - for comboFilter
 
 ~~~jsx
-setValue(value: string | string[]): void;
+setValue(value: string | number | boolean | (string | number | boolean)[]): void;
 ~~~
 
 - for dateFilter
@@ -32,7 +32,7 @@ setValue(value: Date | Date[]): void;
 ~~~
 
 @params:
-- `value: string | string[] | Date | Date[]` - the value to be set for the filter
+- `value: string | number | boolean | (string | number | boolean)[] | Date | Date[]` - the value to be set for the filter
 
 @example:
 grid.getHeaderFilter("country").setValue("Brazil");
@@ -44,9 +44,23 @@ The [`dateFilter`](grid/configuration.md#headerfooter-filters) type of filter su
 
 Note that in case of the enabled `multiselection` or `range` modes, the method awaits the value to be passed as an array.
 
+#### Values of `comboFilter`
+
+In a column with number or boolean values, the value of `comboFilter` can be passed either as is or as a string, for example, `5` or `"5"`, `true` or `"true"`.
+
+When `multiselection` is enabled for `comboFilter`, the method selects all the values of the passed array. The values that are missing from the options of the filter are skipped. Passing `null` or an empty array clears the filter:
+
+~~~jsx
+const statusFilter = grid.getHeaderFilter("status");
+
+statusFilter.setValue(["Active", "Pending"]); // selects both options
+statusFilter.setValue([]); // clears the filter
+~~~
+
 **Related article**: [Header/footer filters](grid/configuration.md#headerfooter-filters)
 
 @changelog:
 
+- The `value` parameter of `comboFilter` can be set as a number, a boolean or an array of such values since v9.4.4
 - The `value` parameter can be set as a *Date* object or as an array of *Date[]* objects since v9.3
 - Added in v8.0
