@@ -8,6 +8,23 @@ description: You can explore what's new in DHTMLX Suite and its release history 
 
 Before updating DHTMLX to the latest version, please check the [Migration to Newer Versions](migration.md) guide to avoid possible breakdowns.
 
+## Version 9.4.4
+
+Released on December 7, 2026
+
+### Fixes
+
+- Chart. Fixed the rotated labels of the bottom and top scales being clipped: the chart now reserves room for the labels rotated with the [`scaleRotate`](chart/api/chart_scales_config.md) property of the scale, unless the `size` of the scale is set
+- Chart. Fixed a chart attached to a Layout cell collapsing when its data was parsed after the chart had been rendered
+- Chart. Fixed the scale labels being laid out according to the width of a fallback font while the theme font was still loading or after the theme was changed
+- Core. Fixed the TypeScript declarations of the widget constructors rejecting `null` as the container; `null` is passed to create a widget that is then attached to a Layout cell, a Window or a Popup
+- Grid. Fixed the [`setValue()`](grid/api/headerfilter/setvalue_method.md#values-of-combofilter) method of a `comboFilter` not selecting an option in a column with number or boolean values; the value can be passed as is or as a string
+- Grid. Fixed the [`setValue()`](grid/api/headerfilter/setvalue_method.md#values-of-combofilter) method of a `comboFilter` with `multiselection` selecting only the first value of the passed array; values missing from the options are skipped, and `null` or an empty array clears the filter
+- Grid. Fixed the [`filterChange`](grid/api/grid_filterchange_event.md) event of a `comboFilter` firing once for every changed option when the `setValue()` or [`clear()`](grid/api/headerfilter/clear_method.md) method was called
+- Grid. Fixed the TypeScript declarations of the header filter `setValue()` method and of the `filterChange` and [`beforeFilter`](grid/api/grid_beforefilter_event.md) events rejecting the number and boolean values that a `comboFilter` can hold
+- Grid. Fixed rows dropped by drag-and-drop ignoring the drop position above or below the target row when the [`group`](grid/api/grid_group_config.md) option was enabled
+- Toolbar/Sidebar/Ribbon/Menu/ContextMenu. Fixed a [`hotkey`](menu/work_with_menu.md#setting-item-hotkey) with a special character, such as `"Ctrl++"`, `"Ctrl+-"` or `"+"`, not being bound; such a hotkey works on both the main keyboard and the numeric keypad, whether or not <kbd>Shift</kbd> is needed to type the character
+
 ## Version 9.4.3
 
 Released on November 17, 2026
