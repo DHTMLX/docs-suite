@@ -12,7 +12,7 @@ description: You can explore the filterChange event of Grid in the documentation
 
 ~~~jsx
 filterChange: (
-    value: string | string[] | Date | Date[],
+    value: string | number | boolean | (string | number | boolean)[] | Date | Date[],
     colId: string | number,
     content: "inputFilter" | "selectFilter" | "comboFilter" | "dateFilter"
 ) => void;
@@ -21,7 +21,7 @@ filterChange: (
 @params:
 The callback of the event is called with the following parameters:
 
-- `value: string | string[] | Date | Date[]` - the current value of the filter
+- `value: string | number | boolean | (string | number | boolean)[] | Date | Date[]` - the current value of the filter
 - `colId: string | number` - the ID of the column where the filter changed
 - `content: string` - the type of the applied filter ("inputFilter", "selectFilter", "comboFilter", or "dateFilter")
 
@@ -37,5 +37,6 @@ The `filterChange` event invokes the [`beforeFilter`](grid/api/grid_beforefilter
 :::
 
 @changelog: 
+- The `value` parameter of the callback function can be a number, a boolean or an array of such values since v9.4.4
 - The `value` parameter of the callback function can be a *Date* object or an array of *Date[]* objects since v9.3
 - Added in v6.3

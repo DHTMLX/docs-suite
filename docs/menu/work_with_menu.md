@@ -223,6 +223,12 @@ menu.data.getItem("id").hotkey = "Ctrl+N";
 menu.paint();
 ~~~
 
+The keys of a hotkey are joined with the `+` sign. You can use the `Ctrl` (or `Cmd`/`Meta`), `Alt` and `Shift` modifiers. A special character is written as it is typed, for example, `"Ctrl++"` or `"Ctrl+-"`. Such a hotkey works on both the main keyboard and the numeric keypad.
+
+:::note
+Don't add `Shift` to a special character that is typed with <kbd>Shift</kbd>: use `"Ctrl++"`, not `"Ctrl+Shift+="`. A hotkey that combines `Shift` with a special character isn't bound.
+:::
+
 ### Removing menu items  
 
 You can remove any item from a menu with the `remove()` method. The item will be removed with all its sub-items.
